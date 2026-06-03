@@ -1,0 +1,42 @@
+.sec3{
+    padding-top:50px;
+    
+}
+
+.sec-3-1{
+    text-align:center;
+    
+}
+
+.sec-3-1 span{
+    font-size:16px;
+}
+
+.sec-3-2{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:20px 100px;
+}
+
+.skill-box{
+    border:2px solid lightgray;
+    border-radius:20px;
+    padding:30px;
+    width:250px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    align-items:center;
+}
+
+.skill-box h3{
+    color:darkorange;
+    text-align:center;
+}
+
+.skill-box span{
+    font-size:16px;
+    text-align:center;
+    width:100%;
+}
